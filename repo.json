@@ -1,0 +1,42 @@
+{
+  "repo": "Toshiba-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Toshiba Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Toshiba Laptop (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "toshiba"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Toshiba/dynabook G83-FP (Portege X30L-G)",
+      "slug": "toshiba-dynabook-g83-fp-portege-x30l-g-efi",
+      "title_en": "Toshiba dynabook G83-FP Portege X30L-G",
+      "folder": "Toshiba-dynabook-G83-FP-Portege-X30L-G",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Toshiba/Dynabook Portege X30-G (S73-DP)",
+      "slug": "toshiba-dynabook-portege-x30-g-s73-dp-efi",
+      "title_en": "Toshiba Dynabook Portege X30-G S73-DP",
+      "folder": "Toshiba-Dynabook-Portege-X30-G-S73-DP",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Toshiba/Dynabook R63 D (Portege Z30-C)",
+      "slug": "toshiba-dynabook-r63-d-portege-z30-c-efi",
+      "title_en": "Toshiba Dynabook R63 D Portege Z30-C",
+      "folder": "Toshiba-Dynabook-R63-D-Portege-Z30-C",
+      "version": "1.0.8"
+    }
+  ]
+}
