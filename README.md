@@ -1,37 +1,36 @@
-# Toshiba Laptop — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="Toshiba Laptop Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-3-green.svg)](https://ocboot.com)
+<h1 align="center">Toshiba Laptop — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **Toshiba Laptop** (Laptop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>Toshiba Laptop</strong> (Laptop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **Toshiba dynabook G83-FP Portege X30L-G** | - | - | macOS | [Download 7z](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-dynabook-G83-FP-Portege-X30L-G-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-g83-fp-portege-x30l-g-efi/) |
-| **Toshiba Dynabook Portege X30-G S73-DP** | - | - | macOS | [Download 7z](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-Dynabook-Portege-X30-G-S73-DP-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-portege-x30-g-s73-dp-efi/) |
-| **Toshiba Dynabook R63 D Portege Z30-C** | - | - | macOS | [Download 7z](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-Dynabook-R63-D-Portege-Z30-C-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-r63-d-portege-z30-c-efi/) |
+- **Toshiba dynabook G83-FP Portege X30L-G** — [EFI Download](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-dynabook-G83-FP-Portege-X30L-G-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-g83-fp-portege-x30l-g-efi/)
+- **Toshiba Dynabook Portege X30-G S73-DP** — [EFI Download](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-Dynabook-Portege-X30-G-S73-DP-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-portege-x30-g-s73-dp-efi/)
+- **Toshiba Dynabook R63 D Portege Z30-C** — [EFI Download](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-Dynabook-R63-D-Portege-Z30-C-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-r63-d-portege-z30-c-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### Toshiba dynabook G83-FP Portege X30L-G
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-dynabook G83-FP (Portégé X30L-G)
+## Disclaimer
 
-### Toshiba Dynabook Portege X30-G S73-DP
-
-Incomplete setup: brightness keys/slider do not work (use a software utility instead); plugging in an external display after booting outputs video, but causes artifacts/garbled graphics on the internal display.
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
