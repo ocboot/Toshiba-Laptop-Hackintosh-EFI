@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **Toshiba dynabook G83-FP Portege X30L-G** — [EFI Download](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-dynabook-G83-FP-Portege-X30L-G-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-g83-fp-portege-x30l-g-efi/)
-- **Toshiba Dynabook Portege X30-G S73-DP** — [EFI Download](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-Dynabook-Portege-X30-G-S73-DP-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-portege-x30-g-s73-dp-efi/)
-- **Toshiba Dynabook R63 D Portege Z30-C** — [EFI Download](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-Dynabook-R63-D-Portege-Z30-C-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-r63-d-portege-z30-c-efi/)
+- **Toshiba dynabook G83-FP Portege X30L-G** — [EFI Download](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-dynabook-G83-FP-Portege-X30L-G-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-g83-fp-portege-x30l-g-hackintosh-efi/)
+- **Toshiba Dynabook Portege X30-G S73-DP** — [EFI Download](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-Dynabook-Portege-X30-G-S73-DP-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-portege-x30-g-s73-dp-hackintosh-efi/)
+- **Toshiba Dynabook R63 D Portege Z30-C** — [EFI Download](https://github.com/ocboot/Toshiba-Laptop-Hackintosh-EFI/releases/download/latest/Toshiba-Dynabook-R63-D-Portege-Z30-C-EFI.7z) · [Details](https://ocboot.com/toshiba-dynabook-r63-d-portege-z30-c-hackintosh-efi/)
 
 ## Installation Guide
 
